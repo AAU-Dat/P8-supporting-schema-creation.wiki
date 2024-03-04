@@ -1,0 +1,17 @@
+### MoSCoW brainstorm
+
+- Parsing SQL
+- Frontend
+- Abstract CRUD
+- Output feedback
+- Environment driver static analysis
+- User driven 'dynamic' analysis
+- Meta/Meso data / Options
+- Snapshots
+- Test generation
+- Validation generation
+- Result export
+- SQL / UML import
+- Live database analysis 
+- API
+- CLI
