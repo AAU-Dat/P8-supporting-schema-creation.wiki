@@ -15,3 +15,11 @@
 - Live database analysis 
 - API
 - CLI
+
+
+### Qualities
+- Soundness
+- Best approximation
+- Terminations
+- Completeness
+- Galios connection
