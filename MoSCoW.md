@@ -1,4 +1,4 @@
-### MoSCoW brainstorm
+### Brainstorm
 
 - Parsing SQL
 - Frontend
