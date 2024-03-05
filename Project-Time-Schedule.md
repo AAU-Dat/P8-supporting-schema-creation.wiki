@@ -1,4 +1,4 @@
-# Project Time Schedule
+# Schedule
 ```mermaid
 gantt
     tickInterval 1week
