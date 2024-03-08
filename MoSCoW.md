@@ -31,7 +31,7 @@
 | Enviroment driven static analysis | Best Approximation              | CLI                     | Validation Generation |
 | SQL import                        | User driven  'dynamic' analysis | Frontend                | Live DB analysis      |
 | Soundness                         |                                 | REPL                    | UML import            |
-| Terminations                      |                                 | Meta/Meso  data/Options |                       |
+| Termination                       |                                 | Meta/Meso  data/Options |                       |
 | Galios connection                 |                                 | Test generation         |                       |
 |                                   |                                 | Result export           |                       |
 |                                   |                                 | Completeness            |                       |
