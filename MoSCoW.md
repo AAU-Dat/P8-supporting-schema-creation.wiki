@@ -24,14 +24,13 @@
 - Completeness
 - Galios connection
 
-### MoSCoW schema
-| **Must have**                     | **Should have**                 | **Could have**          | **Wont have**         |
-|-----------------------------------|---------------------------------|-------------------------|-----------------------|
-| Abstract CRUD                     | Parsing SQL                     | API                     | Snapshots             |
-| Enviroment driven static analysis | Best Approximation              | CLI                     | Validation Generation |
-| SQL import                        | User driven  'dynamic' analysis | Frontend                | Live DB analysis      |
-| Soundness                         |                                 | REPL                    | UML import            |
-| Termination                       |                                 | Meta/Meso  data/Options |                       |
-| Galios connection                 |                                 | Test generation         |                       |
-|                                   |                                 | Result export           |                       |
-|                                   |                                 | Completeness            |                       |
+### MoSCoW schema 
+| **Must have**                     | **Should have**    | **Could have**                  | **Wont have**         |
+|-----------------------------------|--------------------|---------------------------------|-----------------------|
+| Abstract CRUD                     | Result export      | API                             | Snapshots             |
+| Enviroment driven static analysis | Best Approximation | REPL                            | Validation Generation |
+| SQL import                        |                    | Completeness                    | Live DB analysis      |
+| Soundness                         |                    | User driven  'dynamic' analysis | UML import            |
+| Termination                       |                    | Meta/Meso  data/Options         | Frontend              |
+| Galios connection                 |                    | Test generation                 |                       |
+| CLI                               |                    |                                 |                       |
